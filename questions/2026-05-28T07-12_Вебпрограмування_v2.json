@@ -1,0 +1,802 @@
+[
+  {
+    "type": "single",
+    "question": "Що таке DOM (Document Object Model)?",
+    "answers": [
+      {
+        "text": "Об'єктна модель документа, яка представляє HTML-сторінку у вигляді дерева об'єктів",
+        "correct": true
+      },
+      {
+        "text": "Мова програмування для створення вебсайтів",
+        "correct": false
+      },
+      {
+        "text": "Протокол передачі даних між клієнтом і сервером",
+        "correct": false
+      },
+      {
+        "text": "База даних для зберігання вебсторінок",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Який метод JavaScript використовується для отримання елемента HTML за його ідентифікатором?",
+    "answers": [
+      {
+        "text": "document.getElementById()",
+        "correct": true
+      },
+      {
+        "text": "document.getElement()",
+        "correct": false
+      },
+      {
+        "text": "document.findById()",
+        "correct": false
+      },
+      {
+        "text": "document.selectId()",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Яка властивість DOM-елемента дозволяє змінити його текстовий вміст?",
+    "answers": [
+      {
+        "text": "innerHTML",
+        "correct": false
+      },
+      {
+        "text": "textContent",
+        "correct": true
+      },
+      {
+        "text": "nodeValue",
+        "correct": false
+      },
+      {
+        "text": "innerText",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Яку подію JavaScript обробляє натискання кнопки миші на елементі?",
+    "answers": [
+      {
+        "text": "onhover",
+        "correct": false
+      },
+      {
+        "text": "onchange",
+        "correct": false
+      },
+      {
+        "text": "onclick",
+        "correct": true
+      },
+      {
+        "text": "onpress",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Що таке хостинг сайта?",
+    "answers": [
+      {
+        "text": "Програма для редагування коду вебсайту",
+        "correct": false
+      },
+      {
+        "text": "Послуга надання місця на сервері для розміщення файлів вебсайту",
+        "correct": true
+      },
+      {
+        "text": "Протокол для передачі HTML-документів",
+        "correct": false
+      },
+      {
+        "text": "Мова розмітки для створення вебсторінок",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Який протокол використовується для захищеної передачі даних між браузером і вебсервером?",
+    "answers": [
+      {
+        "text": "FTP",
+        "correct": false
+      },
+      {
+        "text": "HTTP",
+        "correct": false
+      },
+      {
+        "text": "HTTPS",
+        "correct": true
+      },
+      {
+        "text": "SMTP",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Що таке вебсервер?",
+    "answers": [
+      {
+        "text": "Комп'ютер або програма, яка обробляє запити клієнтів і надає їм вебсторінки",
+        "correct": true
+      },
+      {
+        "text": "Браузер для перегляду вебсайтів",
+        "correct": false
+      },
+      {
+        "text": "База даних для зберігання контактів",
+        "correct": false
+      },
+      {
+        "text": "Редактор HTML-коду",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Яка з наведених СУБД є реляційною і широко використовується у веброзробці?",
+    "answers": [
+      {
+        "text": "MongoDB",
+        "correct": false
+      },
+      {
+        "text": "Redis",
+        "correct": false
+      },
+      {
+        "text": "MySQL",
+        "correct": true
+      },
+      {
+        "text": "Cassandra",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Що означає абревіатура SQL?",
+    "answers": [
+      {
+        "text": "Server Query Language",
+        "correct": false
+      },
+      {
+        "text": "Structured Query Language",
+        "correct": true
+      },
+      {
+        "text": "Simple Query Logic",
+        "correct": false
+      },
+      {
+        "text": "Standard Question Language",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Яка модель взаємодії використовується у вебі, де браузер надсилає запит, а сервер повертає відповідь?",
+    "answers": [
+      {
+        "text": "P2P (peer-to-peer)",
+        "correct": false
+      },
+      {
+        "text": "Клієнт-сервер",
+        "correct": true
+      },
+      {
+        "text": "Хмарна модель",
+        "correct": false
+      },
+      {
+        "text": "Розподілена модель",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Який метод HTTP-запиту використовується для надсилання даних форми на сервер без відображення їх в URL?",
+    "answers": [
+      {
+        "text": "GET",
+        "correct": false
+      },
+      {
+        "text": "PUT",
+        "correct": false
+      },
+      {
+        "text": "POST",
+        "correct": true
+      },
+      {
+        "text": "DELETE",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Що таке валідація форми на стороні клієнта?",
+    "answers": [
+      {
+        "text": "Перевірка даних, введених користувачем, у браузері до відправлення на сервер",
+        "correct": true
+      },
+      {
+        "text": "Шифрування даних перед збереженням у базі даних",
+        "correct": false
+      },
+      {
+        "text": "Перевірка HTML-коду на відповідність стандартам W3C",
+        "correct": false
+      },
+      {
+        "text": "Перевірка доступності сервера",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Який атрибут HTML-тегу input робить поле обов'язковим для заповнення?",
+    "answers": [
+      {
+        "text": "mandatory",
+        "correct": false
+      },
+      {
+        "text": "required",
+        "correct": true
+      },
+      {
+        "text": "validate",
+        "correct": false
+      },
+      {
+        "text": "important",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Що таке API (Application Programming Interface)?",
+    "answers": [
+      {
+        "text": "Мова програмування для серверної розробки",
+        "correct": false
+      },
+      {
+        "text": "Набір правил і протоколів, що дозволяє різним програмам взаємодіяти між собою",
+        "correct": true
+      },
+      {
+        "text": "Система управління базами даних",
+        "correct": false
+      },
+      {
+        "text": "Протокол захищеної передачі файлів",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Який формат даних найчастіше використовується для обміну інформацією між клієнтом і сервером через API?",
+    "answers": [
+      {
+        "text": "XML",
+        "correct": false
+      },
+      {
+        "text": "CSV",
+        "correct": false
+      },
+      {
+        "text": "JSON",
+        "correct": true
+      },
+      {
+        "text": "TXT",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Який метод JavaScript використовується для вибору елементів DOM за CSS-селектором?",
+    "answers": [
+      {
+        "text": "document.querySelector()",
+        "correct": true
+      },
+      {
+        "text": "document.findElement()",
+        "correct": false
+      },
+      {
+        "text": "document.getBySelector()",
+        "correct": false
+      },
+      {
+        "text": "document.selectCSS()",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Яка технологія дозволяє надсилати асинхронні HTTP-запити з браузера без перезавантаження сторінки?",
+    "answers": [
+      {
+        "text": "CSS Animations",
+        "correct": false
+      },
+      {
+        "text": "AJAX",
+        "correct": true
+      },
+      {
+        "text": "WebSockets тільки",
+        "correct": false
+      },
+      {
+        "text": "FTP",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Що зберігається у файлах cookie браузера?",
+    "answers": [
+      {
+        "text": "Зображення та медіафайли вебсайту",
+        "correct": false
+      },
+      {
+        "text": "Невеликі фрагменти даних, що зберігаються на стороні клієнта (наприклад, сесійні дані)",
+        "correct": true
+      },
+      {
+        "text": "Вихідний код JavaScript-файлів",
+        "correct": false
+      },
+      {
+        "text": "SQL-запити до бази даних",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Яке розширення мають файли PHP?",
+    "answers": [
+      {
+        "text": ".html",
+        "correct": false
+      },
+      {
+        "text": ".js",
+        "correct": false
+      },
+      {
+        "text": ".php",
+        "correct": true
+      },
+      {
+        "text": ".py",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Для чого використовується тег <form> в HTML?",
+    "answers": [
+      {
+        "text": "Для відображення таблиць даних",
+        "correct": false
+      },
+      {
+        "text": "Для створення форми, яка збирає та надсилає дані користувача",
+        "correct": true
+      },
+      {
+        "text": "Для підключення зовнішніх стилів CSS",
+        "correct": false
+      },
+      {
+        "text": "Для вставки зображення на сторінку",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Що означає код HTTP-відповіді 404?",
+    "answers": [
+      {
+        "text": "Запит виконано успішно",
+        "correct": false
+      },
+      {
+        "text": "Сервер недоступний",
+        "correct": false
+      },
+      {
+        "text": "Ресурс не знайдено",
+        "correct": true
+      },
+      {
+        "text": "Доступ заборонено",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Яка мова програмування найчастіше використовується для написання серверної частини вебзастосунку (backend)?",
+    "answers": [
+      {
+        "text": "HTML",
+        "correct": false
+      },
+      {
+        "text": "CSS",
+        "correct": false
+      },
+      {
+        "text": "JavaScript (Node.js) або PHP",
+        "correct": true
+      },
+      {
+        "text": "Markdown",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Які з наведених методів належать до об'єкта document у DOM?",
+    "answers": [
+      {
+        "text": "getElementById()",
+        "correct": true
+      },
+      {
+        "text": "querySelector()",
+        "correct": true
+      },
+      {
+        "text": "getElementsByTagName()",
+        "correct": true
+      },
+      {
+        "text": "fetchElement()",
+        "correct": false
+      },
+      {
+        "text": "loadPage()",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Які з наведених є реляційними системами управління базами даних?",
+    "answers": [
+      {
+        "text": "MySQL",
+        "correct": true
+      },
+      {
+        "text": "PostgreSQL",
+        "correct": true
+      },
+      {
+        "text": "MongoDB",
+        "correct": false
+      },
+      {
+        "text": "Redis",
+        "correct": false
+      },
+      {
+        "text": "SQLite",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Які методи HTTP-запитів використовуються у REST API?",
+    "answers": [
+      {
+        "text": "GET",
+        "correct": true
+      },
+      {
+        "text": "POST",
+        "correct": true
+      },
+      {
+        "text": "DELETE",
+        "correct": true
+      },
+      {
+        "text": "LOAD",
+        "correct": false
+      },
+      {
+        "text": "SEND",
+        "correct": false
+      },
+      {
+        "text": "PUT",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Які з наведених є способами збереження даних на стороні клієнта у браузері?",
+    "answers": [
+      {
+        "text": "Cookies",
+        "correct": true
+      },
+      {
+        "text": "localStorage",
+        "correct": true
+      },
+      {
+        "text": "sessionStorage",
+        "correct": true
+      },
+      {
+        "text": "MySQL",
+        "correct": false
+      },
+      {
+        "text": "FTP-сховище",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Які атрибути HTML використовуються для валідації поля форми?",
+    "answers": [
+      {
+        "text": "required",
+        "correct": true
+      },
+      {
+        "text": "pattern",
+        "correct": true
+      },
+      {
+        "text": "minlength",
+        "correct": true
+      },
+      {
+        "text": "display",
+        "correct": false
+      },
+      {
+        "text": "border",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Що з наведеного відноситься до клієнтської частини вебзастосунку (frontend)?",
+    "answers": [
+      {
+        "text": "HTML",
+        "correct": true
+      },
+      {
+        "text": "CSS",
+        "correct": true
+      },
+      {
+        "text": "JavaScript",
+        "correct": true
+      },
+      {
+        "text": "MySQL",
+        "correct": false
+      },
+      {
+        "text": "Apache сервер",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Які з наведених є прикладами публічних API, якими можна скористатись у вебпрограмуванні?",
+    "answers": [
+      {
+        "text": "Google Maps API",
+        "correct": true
+      },
+      {
+        "text": "OpenWeather API",
+        "correct": true
+      },
+      {
+        "text": "DOM API",
+        "correct": true
+      },
+      {
+        "text": "CSS Reset",
+        "correct": false
+      },
+      {
+        "text": "HTML Validator",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Які складові входять до архітектури клієнт-сервер?",
+    "answers": [
+      {
+        "text": "Браузер (клієнт)",
+        "correct": true
+      },
+      {
+        "text": "Вебсервер",
+        "correct": true
+      },
+      {
+        "text": "База даних",
+        "correct": true
+      },
+      {
+        "text": "Текстовий редактор",
+        "correct": false
+      },
+      {
+        "text": "Принтер",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Які з наведених є популярними вебсерверами?",
+    "answers": [
+      {
+        "text": "Apache",
+        "correct": true
+      },
+      {
+        "text": "Nginx",
+        "correct": true
+      },
+      {
+        "text": "MySQL",
+        "correct": false
+      },
+      {
+        "text": "MongoDB",
+        "correct": false
+      },
+      {
+        "text": "IIS (Internet Information Services)",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Які дії можна виконати з DOM-елементом за допомогою JavaScript?",
+    "answers": [
+      {
+        "text": "Змінити стиль елемента",
+        "correct": true
+      },
+      {
+        "text": "Видалити елемент зі сторінки",
+        "correct": true
+      },
+      {
+        "text": "Додати новий атрибут до елемента",
+        "correct": true
+      },
+      {
+        "text": "Змінити IP-адресу сервера",
+        "correct": false
+      },
+      {
+        "text": "Зберегти файл на сервері напряму",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "text",
+    "question": "Як називається корінний вузол дерева DOM, що представляє весь HTML-документ?",
+    "answers": [
+      {
+        "text": "document",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "type": "text",
+    "question": "Яке значення атрибуту method тегу form використовується для надсилання даних у тілі запиту (не в URL)?",
+    "answers": [
+      {
+        "text": "post",
+        "correct": true
+      },
+      {
+        "text": "POST",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "type": "text",
+    "question": "Як називається процес перевірки HTML-коду сторінки на відповідність стандартам W3C?",
+    "answers": [
+      {
+        "text": "валідація",
+        "correct": true
+      },
+      {
+        "text": "validation",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "type": "text",
+    "question": "Як називається унікальна адреса ресурсу в мережі Інтернет, що вказує на конкретну вебсторінку або файл?",
+    "answers": [
+      {
+        "text": "URL",
+        "correct": true
+      },
+      {
+        "text": "URI",
+        "correct": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,958 @@
+[
+  {
+    "type": "single",
+    "question": "Що таке DOM (Document Object Model)?",
+    "answers": [
+      {
+        "text": "Програмний інтерфейс для роботи з HTML та XML документами у вигляді дерева об'єктів",
+        "correct": true
+      },
+      {
+        "text": "Мова розмітки для створення веб-сторінок",
+        "correct": false
+      },
+      {
+        "text": "Протокол передачі даних між клієнтом і сервером",
+        "correct": false
+      },
+      {
+        "text": "База даних для зберігання веб-контенту",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Який метод JavaScript використовується для отримання елемента DOM за його ідентифікатором?",
+    "answers": [
+      {
+        "text": "document.getElementById()",
+        "correct": true
+      },
+      {
+        "text": "document.getElementByClass()",
+        "correct": false
+      },
+      {
+        "text": "document.findElement()",
+        "correct": false
+      },
+      {
+        "text": "document.selectById()",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Яку властивість DOM-елемента використовують для зміни текстового вмісту елемента?",
+    "answers": [
+      {
+        "text": "textContent",
+        "correct": true
+      },
+      {
+        "text": "innerValue",
+        "correct": false
+      },
+      {
+        "text": "elementText",
+        "correct": false
+      },
+      {
+        "text": "contentValue",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Який метод DOM дозволяє створити новий HTML-елемент?",
+    "answers": [
+      {
+        "text": "document.createElement()",
+        "correct": true
+      },
+      {
+        "text": "document.newElement()",
+        "correct": false
+      },
+      {
+        "text": "document.addElement()",
+        "correct": false
+      },
+      {
+        "text": "document.buildElement()",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Яка подія JavaScript виникає при натисканні кнопки миші на елементі веб-сторінки?",
+    "answers": [
+      {
+        "text": "click",
+        "correct": true
+      },
+      {
+        "text": "press",
+        "correct": false
+      },
+      {
+        "text": "select",
+        "correct": false
+      },
+      {
+        "text": "activate",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Як називається процес перевірки HTML-коду на відповідність стандартам W3C?",
+    "answers": [
+      {
+        "text": "Валідація",
+        "correct": true
+      },
+      {
+        "text": "Компіляція",
+        "correct": false
+      },
+      {
+        "text": "Верифікація",
+        "correct": false
+      },
+      {
+        "text": "Авторизація",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Який сервіс надає W3C для перевірки валідності HTML-сторінок?",
+    "answers": [
+      {
+        "text": "validator.w3.org",
+        "correct": true
+      },
+      {
+        "text": "check.w3.org",
+        "correct": false
+      },
+      {
+        "text": "validate.html.org",
+        "correct": false
+      },
+      {
+        "text": "test.w3c.org",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Що таке хостинг сайта?",
+    "answers": [
+      {
+        "text": "Послуга розміщення файлів сайта на сервері з постійним підключенням до Інтернету",
+        "correct": true
+      },
+      {
+        "text": "Процес розробки дизайну веб-сторінки",
+        "correct": false
+      },
+      {
+        "text": "Система управління базами даних",
+        "correct": false
+      },
+      {
+        "text": "Протокол шифрування з'єднання",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Яке програмне забезпечення є найпопулярнішим веб-сервером у світі?",
+    "answers": [
+      {
+        "text": "Apache HTTP Server",
+        "correct": true
+      },
+      {
+        "text": "Microsoft Word",
+        "correct": false
+      },
+      {
+        "text": "MySQL Workbench",
+        "correct": false
+      },
+      {
+        "text": "FileZilla",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Який протокол використовується для безпечної передачі даних між клієнтом і веб-сервером?",
+    "answers": [
+      {
+        "text": "HTTPS",
+        "correct": true
+      },
+      {
+        "text": "FTP",
+        "correct": false
+      },
+      {
+        "text": "SMTP",
+        "correct": false
+      },
+      {
+        "text": "POP3",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Як називається сторона, яка надсилає HTTP-запит до веб-сервера?",
+    "answers": [
+      {
+        "text": "Клієнт",
+        "correct": true
+      },
+      {
+        "text": "Хост",
+        "correct": false
+      },
+      {
+        "text": "Провайдер",
+        "correct": false
+      },
+      {
+        "text": "Адміністратор",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Яка мова програмування найчастіше використовується для написання серверної логіки у поєднанні з базою даних MySQL?",
+    "answers": [
+      {
+        "text": "PHP",
+        "correct": true
+      },
+      {
+        "text": "CSS",
+        "correct": false
+      },
+      {
+        "text": "HTML",
+        "correct": false
+      },
+      {
+        "text": "SVG",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Який HTTP-метод використовується для надсилання даних форми на сервер без відображення їх в URL?",
+    "answers": [
+      {
+        "text": "POST",
+        "correct": true
+      },
+      {
+        "text": "GET",
+        "correct": false
+      },
+      {
+        "text": "HEAD",
+        "correct": false
+      },
+      {
+        "text": "OPTIONS",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Що таке API (Application Programming Interface)?",
+    "answers": [
+      {
+        "text": "Набір правил і протоколів, що дозволяє різним програмам взаємодіяти між собою",
+        "correct": true
+      },
+      {
+        "text": "Мова розмітки для створення інтерфейсів",
+        "correct": false
+      },
+      {
+        "text": "База даних для зберігання налаштувань програм",
+        "correct": false
+      },
+      {
+        "text": "Редактор коду для веб-розробників",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Який формат даних найчастіше використовується для обміну інформацією через Web API?",
+    "answers": [
+      {
+        "text": "JSON",
+        "correct": true
+      },
+      {
+        "text": "BMP",
+        "correct": false
+      },
+      {
+        "text": "PDF",
+        "correct": false
+      },
+      {
+        "text": "DOC",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Що означає абревіатура SQL?",
+    "answers": [
+      {
+        "text": "Structured Query Language",
+        "correct": true
+      },
+      {
+        "text": "Simple Queue List",
+        "correct": false
+      },
+      {
+        "text": "Server Query Logic",
+        "correct": false
+      },
+      {
+        "text": "Standard Quick Link",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Яку властивість CSS можна змінювати за допомогою JavaScript через об'єкт style елемента DOM?",
+    "answers": [
+      {
+        "text": "backgroundColor",
+        "correct": true
+      },
+      {
+        "text": "back-ground-color",
+        "correct": false
+      },
+      {
+        "text": "bgColor",
+        "correct": false
+      },
+      {
+        "text": "colorBackground",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Який атрибут HTML-форми вказує адресу сервера, на яку надсилатимуться дані?",
+    "answers": [
+      {
+        "text": "action",
+        "correct": true
+      },
+      {
+        "text": "method",
+        "correct": false
+      },
+      {
+        "text": "target",
+        "correct": false
+      },
+      {
+        "text": "enctype",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Який код HTTP-відповіді означає, що сторінку знайдено і запит виконано успішно?",
+    "answers": [
+      {
+        "text": "200",
+        "correct": true
+      },
+      {
+        "text": "404",
+        "correct": false
+      },
+      {
+        "text": "500",
+        "correct": false
+      },
+      {
+        "text": "301",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Як називається технологія JavaScript, що дозволяє надсилати запити на сервер без перезавантаження сторінки?",
+    "answers": [
+      {
+        "text": "AJAX",
+        "correct": true
+      },
+      {
+        "text": "SOAP",
+        "correct": false
+      },
+      {
+        "text": "REST",
+        "correct": false
+      },
+      {
+        "text": "CGI",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Який метод об'єкта localStorage дозволяє зберегти дані у браузері?",
+    "answers": [
+      {
+        "text": "setItem()",
+        "correct": true
+      },
+      {
+        "text": "saveItem()",
+        "correct": false
+      },
+      {
+        "text": "storeData()",
+        "correct": false
+      },
+      {
+        "text": "writeItem()",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Яка команда SQL використовується для отримання даних з таблиці бази даних?",
+    "answers": [
+      {
+        "text": "SELECT",
+        "correct": true
+      },
+      {
+        "text": "GET",
+        "correct": false
+      },
+      {
+        "text": "FETCH",
+        "correct": false
+      },
+      {
+        "text": "READ",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Яке поняття описує архітектурний стиль побудови веб-служб, що використовує HTTP і принципи REST?",
+    "answers": [
+      {
+        "text": "RESTful API",
+        "correct": true
+      },
+      {
+        "text": "SOAP-сервіс",
+        "correct": false
+      },
+      {
+        "text": "CGI-скрипт",
+        "correct": false
+      },
+      {
+        "text": "WebSocket-канал",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Які методи DOM дозволяють вибрати елементи за CSS-селектором?",
+    "answers": [
+      {
+        "text": "querySelector()",
+        "correct": true
+      },
+      {
+        "text": "querySelectorAll()",
+        "correct": true
+      },
+      {
+        "text": "getElementById()",
+        "correct": false
+      },
+      {
+        "text": "findBySelector()",
+        "correct": false
+      },
+      {
+        "text": "getElementByCSS()",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Які з перелічених є вузлами (nodes) у DOM-дереві?",
+    "answers": [
+      {
+        "text": "Елементний вузол (Element node)",
+        "correct": true
+      },
+      {
+        "text": "Текстовий вузол (Text node)",
+        "correct": true
+      },
+      {
+        "text": "Вузол атрибута (Attribute node)",
+        "correct": true
+      },
+      {
+        "text": "Вузол стилю (Style node)",
+        "correct": false
+      },
+      {
+        "text": "Вузол скрипта (Script node)",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Які методи JavaScript використовуються для додавання обробників подій до елементів DOM?",
+    "answers": [
+      {
+        "text": "addEventListener()",
+        "correct": true
+      },
+      {
+        "text": "attachEvent()",
+        "correct": true
+      },
+      {
+        "text": "bindEvent()",
+        "correct": false
+      },
+      {
+        "text": "onEvent()",
+        "correct": false
+      },
+      {
+        "text": "subscribeEvent()",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Які технології відносяться до клієнтської частини веб-розробки?",
+    "answers": [
+      {
+        "text": "HTML",
+        "correct": true
+      },
+      {
+        "text": "CSS",
+        "correct": true
+      },
+      {
+        "text": "JavaScript",
+        "correct": true
+      },
+      {
+        "text": "PHP",
+        "correct": false
+      },
+      {
+        "text": "MySQL",
+        "correct": false
+      },
+      {
+        "text": "Apache",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Які з перелічених є видами хостингу веб-сайтів?",
+    "answers": [
+      {
+        "text": "Shared hosting (спільний хостинг)",
+        "correct": true
+      },
+      {
+        "text": "VPS (Virtual Private Server)",
+        "correct": true
+      },
+      {
+        "text": "Dedicated server (виділений сервер)",
+        "correct": true
+      },
+      {
+        "text": "DNS-хостинг",
+        "correct": false
+      },
+      {
+        "text": "FTP-хостинг",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Які популярні системи управління базами даних використовуються у веб-розробці?",
+    "answers": [
+      {
+        "text": "MySQL",
+        "correct": true
+      },
+      {
+        "text": "PostgreSQL",
+        "correct": true
+      },
+      {
+        "text": "MongoDB",
+        "correct": true
+      },
+      {
+        "text": "Photoshop",
+        "correct": false
+      },
+      {
+        "text": "FileZilla",
+        "correct": false
+      },
+      {
+        "text": "Sublime Text",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Які з перелічених є HTTP-методами для взаємодії клієнта з сервером?",
+    "answers": [
+      {
+        "text": "GET",
+        "correct": true
+      },
+      {
+        "text": "POST",
+        "correct": true
+      },
+      {
+        "text": "DELETE",
+        "correct": true
+      },
+      {
+        "text": "LOAD",
+        "correct": false
+      },
+      {
+        "text": "SEND",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Які атрибути можна використати в елементі <input> для HTML-валідації форми без JavaScript?",
+    "answers": [
+      {
+        "text": "required",
+        "correct": true
+      },
+      {
+        "text": "pattern",
+        "correct": true
+      },
+      {
+        "text": "minlength",
+        "correct": true
+      },
+      {
+        "text": "validate",
+        "correct": false
+      },
+      {
+        "text": "checkform",
+        "correct": false
+      },
+      {
+        "text": "control",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Які способи зберігання даних у браузері підтримує сучасний JavaScript?",
+    "answers": [
+      {
+        "text": "localStorage",
+        "correct": true
+      },
+      {
+        "text": "sessionStorage",
+        "correct": true
+      },
+      {
+        "text": "Cookies",
+        "correct": true
+      },
+      {
+        "text": "serverStorage",
+        "correct": false
+      },
+      {
+        "text": "browserDB",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Які принципи є основними для архітектури REST API?",
+    "answers": [
+      {
+        "text": "Stateless (без збереження стану)",
+        "correct": true
+      },
+      {
+        "text": "Використання стандартних HTTP-методів",
+        "correct": true
+      },
+      {
+        "text": "Обов'язкове шифрування всіх запитів алгоритмом AES",
+        "correct": false
+      },
+      {
+        "text": "Ресурси ідентифікуються через URI",
+        "correct": true
+      },
+      {
+        "text": "Використання лише формату XML",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Які з перелічених є популярними веб-серверами?",
+    "answers": [
+      {
+        "text": "Apache",
+        "correct": true
+      },
+      {
+        "text": "Nginx",
+        "correct": true
+      },
+      {
+        "text": "Microsoft IIS",
+        "correct": true
+      },
+      {
+        "text": "WordPress",
+        "correct": false
+      },
+      {
+        "text": "phpMyAdmin",
+        "correct": false
+      },
+      {
+        "text": "Joomla",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Які характеристики описують поняття «інтерактивна веб-сторінка»?",
+    "answers": [
+      {
+        "text": "Реагує на дії користувача без перезавантаження",
+        "correct": true
+      },
+      {
+        "text": "Використовує JavaScript для динамічної зміни вмісту",
+        "correct": true
+      },
+      {
+        "text": "Містить лише статичний текст і зображення",
+        "correct": false
+      },
+      {
+        "text": "Дозволяє обробляти події миші та клавіатури",
+        "correct": true
+      },
+      {
+        "text": "Не потребує браузера для відображення",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Які методи JavaScript можна використати для роботи з cookies у браузері?",
+    "answers": [
+      {
+        "text": "document.cookie (для читання та запису)",
+        "correct": true
+      },
+      {
+        "text": "Бібліотека js-cookie",
+        "correct": true
+      },
+      {
+        "text": "document.saveCookie()",
+        "correct": false
+      },
+      {
+        "text": "window.getCookies()",
+        "correct": false
+      },
+      {
+        "text": "navigator.cookies",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "type": "text",
+    "question": "Як називається деревоподібна структура об'єктів, що представляє HTML-документ у браузері?",
+    "answers": [
+      {
+        "text": "DOM",
+        "correct": true
+      },
+      {
+        "text": "Document Object Model",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "type": "text",
+    "question": "Введіть назву методу JavaScript, що повертає перший елемент DOM, який відповідає вказаному CSS-селектору.",
+    "answers": [
+      {
+        "text": "querySelector",
+        "correct": true
+      },
+      {
+        "text": "querySelector()",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "type": "text",
+    "question": "Як називається протокол безпечної передачі гіпертексту, що шифрує з'єднання між клієнтом і сервером?",
+    "answers": [
+      {
+        "text": "HTTPS",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "type": "text",
+    "question": "Яким HTTP-кодом відповідає сервер, якщо запитана сторінка не знайдена?",
+    "answers": [
+      {
+        "text": "404",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "type": "text",
+    "question": "Як називається технологія асинхронного обміну даними між браузером і сервером без перезавантаження сторінки?",
+    "answers": [
+      {
+        "text": "AJAX",
+        "correct": true
+      },
+      {
+        "text": "Ajax",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "type": "text",
+    "question": "Як називається об'єкт браузера, що дозволяє зберігати дані між сесіями на стороні клієнта і доступний після закриття вкладки?",
+    "answers": [
+      {
+        "text": "localStorage",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "type": "text",
+    "question": "Введіть назву мови запитів до реляційних баз даних, яку використовують MySQL та PostgreSQL.",
+    "answers": [
+      {
+        "text": "SQL",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "type": "text",
+    "question": "Як називається архітектурний стиль веб-служб, що використовує HTTP і дозволяє звертатися до ресурсів через URI?",
+    "answers": [
+      {
+        "text": "REST",
+        "correct": true
+      },
+      {
+        "text": "RESTful",
+        "correct": true
+      }
+    ]
+  }
+]
