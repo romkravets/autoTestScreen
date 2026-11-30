@@ -1,0 +1,298 @@
+[
+  {
+    "type": "single",
+    "question": "На основі якого мікроконтролера побудована плата UNO?",
+    "answers": [
+      { "text": "ESP32", "correct": false },
+      { "text": "ATmega328", "correct": true },
+      { "text": "ATtiny85", "correct": false },
+      { "text": "STM32", "correct": false }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Скільки разів виконується вміст функції void setup() у скетчі?",
+    "answers": [
+      { "text": "Постійно, у нескінченному циклі", "correct": false },
+      { "text": "Один раз на кожну секунду роботи", "correct": false },
+      { "text": "Один раз під час запуску контролера", "correct": true },
+      { "text": "Тільки тоді, коли відкрито монітор COM-порту", "correct": false }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Що робить команда pinMode(13, OUTPUT);?",
+    "answers": [
+      { "text": "Налаштовує пін 13 як вихід, щоб подавати на нього напругу", "correct": true },
+      { "text": "Подає на пін 13 високий рівень напруги 5 В", "correct": false },
+      { "text": "Зчитує значення з піна 13", "correct": false },
+      { "text": "Призупиняє програму на 13 мілісекунд", "correct": false }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "У яких одиницях задається час у функції delay()?",
+    "answers": [
+      { "text": "У секундах", "correct": false },
+      { "text": "У мікросекундах", "correct": false },
+      { "text": "У хвилинах", "correct": false },
+      { "text": "У мілісекундах", "correct": true }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Які твердження про роботу з COM-портом (клас Serial) правильні? Оберіть усі правильні відповіді.",
+    "answers": [
+      { "text": "Serial.begin() встановлює швидкість передачі даних", "correct": true },
+      { "text": "Serial.println() після виводу переводить курсор на новий рядок", "correct": true },
+      { "text": "Serial.print() після виводу переводить курсор на новий рядок", "correct": false },
+      { "text": "Швидкість серійного порту вимірюється в бодах (біт за секунду)", "correct": true },
+      { "text": "Клас Serial використовують для подачі напруги на світлодіод", "correct": false }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "На які групи можна поділити термінали (виводи) плати UNO? Оберіть усі правильні відповіді.",
+    "answers": [
+      { "text": "Цифрові", "correct": true },
+      { "text": "Аналогові", "correct": true },
+      { "text": "Живлення (5V, 3.3V, GND)", "correct": true },
+      { "text": "Оптичні", "correct": false },
+      { "text": "Бездротові", "correct": false }
+    ]
+  },
+  {
+    "type": "text",
+    "question": "До якого піна плати UNO під'єднаний вбудований світлодіод, позначений літерою L? Впишіть лише число.",
+    "answers": [
+      { "text": "13", "correct": true }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "За якою ознакою можна відрізнити анод світлодіода від катода?",
+    "answers": [
+      { "text": "Анод має коротший вивід", "correct": false },
+      { "text": "Анод має довший вивід", "correct": true },
+      { "text": "З боку анода корпус трохи зрізаний", "correct": false },
+      { "text": "Анод завжди червоного кольору", "correct": false }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Навіщо світлодіод підключають до піна через резистор?",
+    "answers": [
+      { "text": "Щоб збільшити яскравість світлодіода", "correct": false },
+      { "text": "Щоб змінити колір світіння", "correct": false },
+      { "text": "Щоб обмежити силу струму й не пошкодити світлодіод", "correct": true },
+      { "text": "Щоб світлодіод блимав без функції delay()", "correct": false }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Скільки разів виконається тіло циклу for (int i = 0; i < 3; i++)?",
+    "answers": [
+      { "text": "2 рази", "correct": false },
+      { "text": "4 рази", "correct": false },
+      { "text": "Нескінченно", "correct": false },
+      { "text": "3 рази", "correct": true }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Які твердження про будову макетної плати правильні? Оберіть усі правильні відповіді.",
+    "answers": [
+      { "text": "Червона шина вздовж краю плати — це «плюс» схеми", "correct": true },
+      { "text": "Центральні отвори з'єднані рядами поперек плати", "correct": true },
+      { "text": "Поглиблення посередині дає змогу ставити мікросхеми в DIP-корпусах", "correct": true },
+      { "text": "Усі отвори макетної плати з'єднані між собою", "correct": false },
+      { "text": "Синя шина вздовж краю плати — це «плюс» схеми", "correct": false }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Що можна передати другим аргументом у digitalWrite(pin, ...), щоб подати на пін високий рівень напруги? Оберіть усі правильні відповіді.",
+    "answers": [
+      { "text": "HIGH", "correct": true },
+      { "text": "1", "correct": true },
+      { "text": "true", "correct": true },
+      { "text": "5", "correct": false },
+      { "text": "ON", "correct": false }
+    ]
+  },
+  {
+    "type": "text",
+    "question": "Резистор якого номіналу (в Омах) використовували в лабораторних для підключення світлодіода? Впишіть лише число.",
+    "answers": [
+      { "text": "220", "correct": true }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Що означає абревіатура RGB?",
+    "answers": [
+      { "text": "Red, Green, Blue — червоний, зелений, синій", "correct": true },
+      { "text": "Red, Gray, Black — червоний, сірий, чорний", "correct": false },
+      { "text": "Resistor, Ground, Board — резистор, земля, плата", "correct": false },
+      { "text": "Red, Gold, Brown — червоний, золотий, коричневий", "correct": false }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Що таке ШІМ (широтно-імпульсна модуляція, PWM)?",
+    "answers": [
+      { "text": "Спосіб зчитування аналогових значень з датчика", "correct": false },
+      { "text": "Отримання змінного значення струму за допомогою цифрового сигналу зі зміною ширини імпульсу", "correct": true },
+      { "text": "Протокол передачі даних через USB-кабель", "correct": false },
+      { "text": "Спосіб маркування резисторів кольоровими смужками", "correct": false }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "У якому діапазоні задається значення в analogWrite(pin, value) для цифрових пінів з ШІМ?",
+    "answers": [
+      { "text": "0–1023", "correct": false },
+      { "text": "0–5", "correct": false },
+      { "text": "0–255", "correct": true },
+      { "text": "0–100", "correct": false }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Які кольори отримаємо, якщо в RGB-світлодіоді одночасно ввімкнути два кристали? Оберіть усі правильні відповіді.",
+    "answers": [
+      { "text": "Червоний + зелений = жовтий", "correct": true },
+      { "text": "Червоний + синій = фіолетовий (пурпуровий)", "correct": true },
+      { "text": "Зелений + синій = блакитний", "correct": true },
+      { "text": "Червоний + зелений = синій", "correct": false },
+      { "text": "Зелений + синій = чорний", "correct": false }
+    ]
+  },
+  {
+    "type": "text",
+    "question": "Скільки контактів (виводів) має RGB-світлодіод? Впишіть лише число.",
+    "answers": [
+      { "text": "4", "correct": true },
+      { "text": "чотири", "correct": true }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Яким символом на платі UNO позначені цифрові піни, що підтримують ШІМ?",
+    "answers": [
+      { "text": "#", "correct": false },
+      { "text": "*", "correct": false },
+      { "text": "A", "correct": false },
+      { "text": "~", "correct": true }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "У якому діапазоні повертає значення функція analogRead() під час зчитування потенціометра?",
+    "answers": [
+      { "text": "0–1023", "correct": true },
+      { "text": "0–255", "correct": false },
+      { "text": "Тільки 0 або 1", "correct": false },
+      { "text": "0–5", "correct": false }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Чому значення, зчитане з потенціометра, ділять на 4 перед передачею в analogWrite()?",
+    "answers": [
+      { "text": "Бо RGB-світлодіод має 4 виводи", "correct": false },
+      { "text": "Бо analogRead() дає 0–1023, а analogWrite() приймає 0–255", "correct": true },
+      { "text": "Щоб потенціометр не перегрівався", "correct": false },
+      { "text": "Бо плата працює від напруги 4 В", "correct": false }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Які твердження про умовний оператор if правильні? Оберіть усі правильні відповіді.",
+    "answers": [
+      { "text": "Умова записується в дужках після ключового слова if", "correct": true },
+      { "text": "Код після else виконується, коли умова хибна", "correct": true },
+      { "text": "Оператор if можна використовувати без else", "correct": true },
+      { "text": "Ключове слово else обов'язкове після кожного if", "correct": false },
+      { "text": "Умова в if може мати три варіанти відповіді", "correct": false }
+    ]
+  },
+  {
+    "type": "text",
+    "question": "Як називається функція, яка зчитує стан кнопки (цифрового датчика)? Впишіть назву функції.",
+    "answers": [
+      { "text": "digitalRead", "correct": true },
+      { "text": "digitalRead()", "correct": true }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Які з цих компонентів у лабораторних роботах використовувалися як пристрої вводу (датчики)? Оберіть усі правильні відповіді.",
+    "answers": [
+      { "text": "Кнопка", "correct": true },
+      { "text": "Потенціометр", "correct": true },
+      { "text": "Датчик балансу (нахилу)", "correct": true },
+      { "text": "Світлодіод", "correct": false },
+      { "text": "Зумер", "correct": false }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Як улаштований датчик балансу (нахилу)?",
+    "answers": [
+      { "text": "Це змінний резистор із поворотною ручкою", "correct": false },
+      { "text": "Це металева пластина з напиленням струмопровідної кераміки", "correct": false },
+      { "text": "Це капсула з металевою кулькою, яка замикає або розмикає контакти", "correct": true },
+      { "text": "Це напівпровідниковий кристал, що світиться під струмом", "correct": false }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Які твердження про роботу датчика балансу правильні? Оберіть усі правильні відповіді.",
+    "answers": [
+      { "text": "Датчик видає цифровий сигнал: логічний нуль або одиницю", "correct": true },
+      { "text": "У вертикальному положенні кулька падає на дно і замикає контакти", "correct": true },
+      { "text": "Датчик працює як вимикач, що залежить від положення в просторі", "correct": true },
+      { "text": "Датчик повертає точний кут нахилу в градусах", "correct": false },
+      { "text": "Значення з датчика зчитують функцією analogRead() в діапазоні 0–1023", "correct": false }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "Чим пасивний зумер відрізняється від активного?",
+    "answers": [
+      { "text": "Пасивний зумер може змінювати частоту звучання", "correct": true },
+      { "text": "Пасивний зумер звучить голосніше", "correct": false },
+      { "text": "Пасивному зумеру не потрібне живлення", "correct": false },
+      { "text": "Пасивний зумер може тільки вмикатися й вимикатися", "correct": false }
+    ]
+  },
+  {
+    "type": "single",
+    "question": "На якому фізичному явищі заснований принцип дії зумера?",
+    "answers": [
+      { "text": "Фотоефект", "correct": false },
+      { "text": "Електромагнітна індукція", "correct": false },
+      { "text": "Ефект Доплера", "correct": false },
+      { "text": "П'єзоелектричний ефект", "correct": true }
+    ]
+  },
+  {
+    "type": "multiple",
+    "question": "Які твердження про функції tone() і noTone() правильні? Оберіть усі правильні відповіді.",
+    "answers": [
+      { "text": "tone(pin, frequency) генерує на піні звук заданої частоти", "correct": true },
+      { "text": "noTone() припиняє генерацію звуку", "correct": true },
+      { "text": "Використання tone() вимикає ШІМ на пінах 3 і 11", "correct": true },
+      { "text": "Другий аргумент tone() — тривалість звуку в секундах", "correct": false },
+      { "text": "noTone() змінює гучність звуку", "correct": false }
+    ]
+  },
+  {
+    "type": "text",
+    "question": "Яке значення поверне map(512, 0, 1023, 0, 100)? Впишіть лише ціле число.",
+    "answers": [
+      { "text": "50", "correct": true }
+    ]
+  }
+]

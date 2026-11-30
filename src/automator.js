@@ -190,10 +190,15 @@ async function fillTextQuestion(page, block, question) {
   // not a ProseMirror editor. Wait for the block to fully render first.
   await humanWait(500, 800);
 
+  // The block also has a "Тривалість, сек" input — exclude it, otherwise the
+  // 2nd answer lands in the duration field and the save fails validation.
+  const ANSWER_INPUT =
+    'input[type="text"]:not([disabled]):not([placeholder*="Тривалість"]):not([placeholder*="сек"])';
+
   // Each correct answer gets its own input field
   for (let i = 0; i < correctAnswers.length; i++) {
     // Try to find an existing empty input
-    const inputs = block.locator('input[type="text"]:not([disabled])');
+    const inputs = block.locator(ANSWER_INPUT);
     const inputCount = await inputs.count();
 
     // If we need more fields than exist, click "Додати варіант" inside the block
@@ -206,7 +211,7 @@ async function fillTextQuestion(page, block, question) {
       }
     }
 
-    const input = block.locator('input[type="text"]:not([disabled])').nth(i);
+    const input = block.locator(ANSWER_INPUT).nth(i);
     const inputVisible = await input.isVisible({ timeout: 3000 }).catch(() => false);
     if (inputVisible) {
       await input.scrollIntoViewIfNeeded();
@@ -238,6 +243,28 @@ async function fillQuestion(page, block, question) {
   await saveBtn.scrollIntoViewIfNeeded();
   await saveBtn.click();
   await humanWait(1000, 2000);
+
+  // If the site rejected the form (validation error), the editor stays open
+  // and every following question would fail to add. Detect it here.
+  const closed = await saveBtn
+    .waitFor({ state: 'hidden', timeout: 8000 })
+    .then(() => true)
+    .catch(() => false);
+  if (!closed) {
+    throw new Error('Question was not saved — the editor form is still open (validation error?)');
+  }
+}
+
+// Close an unsaved question form so the next questions can be added.
+async function cancelOpenForm(page) {
+  const cancelBtn = page.locator('button:visible', { hasText: 'Скасувати' }).last();
+  const visible = await cancelBtn.isVisible({ timeout: 2000 }).catch(() => false);
+  if (!visible) return false;
+  page.once('dialog', (d) => d.accept().catch(() => {}));
+  await cancelBtn.scrollIntoViewIfNeeded();
+  await cancelBtn.click();
+  await humanWait(1000, 1500);
+  return !(await cancelBtn.isVisible({ timeout: 1000 }).catch(() => false));
 }
 
 // ── Main entry point ──────────────────────────────────────────────────────────
@@ -257,6 +284,7 @@ export async function createTest(title, questions, options = {}) {
     await ensureDesignerReady(page);
 
     // Process each question
+    const failed = [];
     for (let i = 0; i < questions.length; i++) {
       const q = questions[i];
       console.log(`[${i + 1}/${questions.length}] type=${q.type} — ${q.question.slice(0, 60)}...`);
@@ -267,8 +295,16 @@ export async function createTest(title, questions, options = {}) {
       } catch (err) {
         console.error(`Error on question ${i + 1}:`, err.message);
         await screenshot(page, `error-q${i + 1}`);
-        console.log('Skipping this question. Press Enter to continue...');
-        await new Promise((resolve) => process.stdin.once('data', resolve));
+        failed.push(i + 1);
+        // Close the half-filled form, otherwise all following questions fail too
+        const recovered = await cancelOpenForm(page).catch(() => false);
+        if (recovered) {
+          console.log('Unsaved form closed — skipping this question and continuing.');
+        } else {
+          console.log('Could not close the form automatically.');
+          console.log('Close it in the browser ("Скасувати"), then press Enter to continue...');
+          await new Promise((resolve) => process.stdin.once('data', resolve));
+        }
       }
 
       // Anti-bot pause every 5 questions
@@ -279,6 +315,9 @@ export async function createTest(title, questions, options = {}) {
     }
 
     console.log('\nAll questions processed. Review in browser and publish manually.');
+    if (failed.length) {
+      console.log(`⚠ Not added (add manually or re-run): ${failed.join(', ')}`);
+    }
     console.log('Press Enter to close browser...');
     await new Promise((resolve) => process.stdin.once('data', resolve));
   } finally {
